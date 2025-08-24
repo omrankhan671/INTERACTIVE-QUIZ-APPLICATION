@@ -1,4 +1,10 @@
-# Polished Interactive Quiz
+# Polished Interactive Quiz application
+*COMPANY*: CODTECH IT SOLUTIONS
+*NAME*: MOHAMMED OMRAN KHAN
+*INTERN ID*: CD04DZ1880
+*DOMAIN*: FRONTEND DEVELOPMENT
+*DURATION*: 4 WEEKS
+*MENTOR*: NEELA SANTOSH
 
 This is a simple interactive quiz application built with HTML, CSS, and JavaScript.
 
